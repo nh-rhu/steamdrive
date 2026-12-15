@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StreamDrive</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <span class="logo">STREAMDRIVE</span>
+  <button id="t-home" class="on">Home</button>
+  <button id="t-files">Files</button>
+</nav>
+<div id="view"></div>
+<div id="player">
+  <div id="art"></div>
+  <div id="np"><b id="title"></b><br><small id="sub"></small></div>
+  <button id="prev" aria-label="Previous track">⏮</button>
+  <audio id="audio" controls></audio>
+  <button id="next" aria-label="Next track">⏭</button>
+</div>
+<div id="modal"></div>
+<div id="toast"></div>
+<input type="file" id="pick" multiple hidden>
+
+<script src="app.js"></script>
+</body>
+</html>
