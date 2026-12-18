@@ -7,7 +7,7 @@ set -euo pipefail
 
 REPO="${REPO:-nh-rhu/steamdrive}"
 BRANCH="${BRANCH:-main}"
-HOSTNAME_CT="${HOSTNAME_CT:-steamdrive}"
+HOSTNAME_CT="${HOSTNAME_CT:-streamdrive}"
 DISK_GB="${DISK_GB:-8}"
 RAM_MB="${RAM_MB:-512}"
 CORES="${CORES:-1}"
