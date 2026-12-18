@@ -5,9 +5,9 @@
 # Optional settings, set before the command:  CTID=120 STORAGE=local-lvm DISK_GB=16 RAM_MB=512 BRIDGE=vmbr0
 set -euo pipefail
 
-REPO="${REPO:-nh-rhu/streamdrive}"
+REPO="${REPO:-nh-rhu/steamdrive}"
 BRANCH="${BRANCH:-main}"
-HOSTNAME_CT="${HOSTNAME_CT:-streamdrive}"
+HOSTNAME_CT="${HOSTNAME_CT:-steamdrive}"
 DISK_GB="${DISK_GB:-8}"
 RAM_MB="${RAM_MB:-512}"
 CORES="${CORES:-1}"
